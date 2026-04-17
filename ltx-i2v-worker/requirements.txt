@@ -1,0 +1,9 @@
+runpod
+diffusers>=0.31.0
+transformers
+accelerate
+imageio[ffmpeg]
+imageio-ffmpeg
+Pillow
+requests
+numpy

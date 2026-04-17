@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "runpod-workers": {
+      "command": "python",
+      "args": [
+        "/Users/linuszytowski/mcp-server/server.py"
+      ],
+      "env": {
+        "RUNPOD_API_KEY": "",
+        "FLUX_ENDPOINT_ID": "3b3yxfegbb99du",
+        "LTX_ENDPOINT_ID": "sierzh7gqx85wh"
+      }
+    }
+  }
+}
